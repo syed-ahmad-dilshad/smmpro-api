@@ -1,0 +1,5 @@
+{
+  "name": "SMMPro Panel Dashboard",
+  "description": "A web-based dashboard to interact with the SMMPro.pk API. Manage services, place orders, check balances, and track order statuses with a clean and modern interface.",
+  "requestFramePermissions": []
+}
